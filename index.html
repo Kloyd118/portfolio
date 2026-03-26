@@ -9,12 +9,10 @@
 </head>
 <body>
 
-  <!-- ========== NAVBAR ========== -->
   <nav class="navbar">
     <div class="nav-wrapper">
       <span class="nav-brand">Kloyd Molina</span>
 
-      <!-- Hamburger for mobile -->
       <button class="hamburger" id="hamburger">
         <span></span>
         <span></span>
@@ -31,11 +29,9 @@
     </div>
   </nav>
 
-  <!-- ========== HOME SECTION ========== -->
   <section id="home" class="home-section">
     <div class="home-wrapper">
 
-      <!-- PHOTO — Replace "profile.jpg" with your actual photo filename -->
       <div class="photo-box">
         <img
           src="pic.jpg"
@@ -43,11 +39,11 @@
           class="profile-photo"
           onerror="this.style.display='none'; document.getElementById('photo-placeholder').style.display='flex';"
         />
-
+        
       </div>
 
-      <!-- NAME & INTRO -->
       <div class="home-text">
+        <p class="hello-text">Hello, I'm</p>
         <h1 class="my-name">Kloyd Molina</h1>
         <h2 class="my-role">Aspiring Web Developer</h2>
         <p class="my-tagline">
@@ -62,7 +58,6 @@
     </div>
   </section>
 
-  <!-- ========== EDUCATION SECTION ========== -->
   <section id="education" class="section white-bg">
     <div class="section-wrapper">
 
@@ -85,21 +80,26 @@
       </div>
 
       <div class="education-card">
-        <div class="edu-icon">🎓</div>
+        <div class="edu-icon">📘</div>
         <div class="edu-details">
-          <h3>Senior High Graduate</h3>
-          <p class="school-name">Monkayo National High School Senior High School</p>
-          <p class="edu-year">2nd Year Student &nbsp;|&nbsp; 2026 – Present</p>
-          <p class="edu-desc">
-            Currently studying core subjects in information technology including
-            web development, programming, database management, and systems analysis.
-          </p>
+          <h3>Senior High School</h3>
+          <p class="school-name">Monkayo National High School — Senior High School</p>
+          <p class="edu-year">Graduated &nbsp;|&nbsp; 2021 – 2023</p>
         </div>
+      </div>
+
+      <div class="education-card">
+        <div class="edu-icon">📗</div>
+        <div class="edu-details">
+          <h3>Junior High School</h3>
+          <p class="school-name">Monkayo National High School</p>
+          <p class="edu-year">Graduated &nbsp;|&nbsp; 2017 – 2021</p>
+        </div>
+      </div>
 
     </div>
   </section>
 
-  <!-- ========== SKILLS SECTION ========== -->
   <section id="skills" class="section cream-bg">
     <div class="section-wrapper">
 
@@ -144,7 +144,6 @@
     </div>
   </section>
 
-  <!-- ========== PROJECTS SECTION ========== -->
   <section id="projects" class="section white-bg">
     <div class="section-wrapper">
 
@@ -155,7 +154,6 @@
 
       <div class="projects-grid">
 
-        <!-- Project 1 -->
         <div class="project-card">
           <div class="project-top">
             <span class="proj-num">01</span>
@@ -173,7 +171,6 @@
           </div>
         </div>
 
-        <!-- Project 2 -->
         <div class="project-card">
           <div class="project-top">
             <span class="proj-num">02</span>
@@ -194,7 +191,6 @@
     </div>
   </section>
 
-  <!-- ========== CONTACT SECTION ========== -->
   <section id="contact" class="section cream-bg">
     <div class="section-wrapper">
 
@@ -203,58 +199,47 @@
         <div class="header-line"></div>
       </div>
 
-        <!-- Contact Details -->
-        <div class="contact-details">
-          <p class="contact-intro">
-            Feel free to reach out — I'd love to connect!
-          </p>
+      <div class="contact-only">
 
-          <a href="mailto:kloydmolina118@gmail.com" class="contact-row">
-            <span class="contact-emoji">📧</span>
-            <div>
-              <p class="c-label">Email</p>
-              <p class="c-value">kloydmolina118@gmail.com</p>
-            </div>
-          </a>
+        <p class="contact-intro">Feel free to reach out — I'd love to connect!</p>
 
-          <a href="tel:09941526838" class="contact-row">
-            <span class="contact-emoji">📱</span>
-            <div>
-              <p class="c-label">Phone</p>
-              <p class="c-value">0994 152 6838</p>
-            </div>
-          </a>
-
-          <div class="contact-row">
-            <span class="contact-emoji">📍</span>
-            <div>
-              <p class="c-label">Location</p>
-              <p class="c-value">Davao City, Philippines</p>
-            </div>
+        <a href="mailto:kloydmolina118@gmail.com" class="contact-row">
+          <span class="contact-emoji">📧</span>
+          <div>
+            <p class="c-label">Email</p>
+            <p class="c-value">kloydmolina118@gmail.com</p>
           </div>
+        </a>
 
-          <div class="contact-row">
-            <span class="contact-emoji">🏫</span>
-            <div>
-              <p class="c-label">School</p>
-              <p class="c-value">Ateneo de Davao University</p>
-            </div>
+        <a href="tel:09941526838" class="contact-row">
+          <span class="contact-emoji">📱</span>
+          <div>
+            <p class="c-label">Phone</p>
+            <p class="c-value">0994 152 6838</p>
           </div>
-        
+        </a>
 
+        <div class="contact-row">
+          <span class="contact-emoji">📍</span>
+          <div>
+            <p class="c-label">Location</p>
+            <p class="c-value">Davao City, Philippines</p>
+          </div>
+        </div>
 
-
-        
+        <div class="contact-row">
+          <span class="contact-emoji">🏫</span>
+          <div>
+            <p class="c-label">School</p>
+            <p class="c-value">Ateneo de Davao University</p>
+          </div>
+        </div>
 
       </div>
     </div>
   </section>
 
-  <!-- ========== FOOTER ========== -->
-  <footer class="footer">
-    <p>© 2025 <strong>Kloyd Molina</strong> · BSIT 2nd Year · Ateneo de Davao University</p>
-  </footer>
 
-  <script src="script.js"></script>
-</body>
-</html>
+  <footer class="footer">
+    <p>© 2026 </p>
+  </footer>

@@ -1,35 +1,20 @@
-/* ================================================
-   KLOYD MOLINA — PORTFOLIO
-   Color Palette: Green + Cream
-   Font: Poppins
-   ================================================ */
-
-
-/* -----------------------------------------------
-   1. COLOR & FONT VARIABLES
-   (Change these to update the whole site's look!)
------------------------------------------------ */
 :root {
-  --green:       #5a9e6f;    /* main green (medium, not dark) */
-  --green-hover: #4a8c5c;    /* slightly darker green for hover */
-  --green-light: #eaf4ee;    /* very light green for backgrounds */
-  --green-badge: #d4ebdb;    /* light green for tags/badges */
+  --green:       #5a9e6f;    
+  --green-hover: #4a8c5c;    
+  --green-light: #eaf4ee;    
+  --green-badge: #d4ebdb;    
 
-  --cream:       #fffdf6;    /* main cream background */
-  --cream-2:     #f5f0e4;    /* slightly darker cream */
+  --cream:       #fffdf6;    
+  --cream-2:     #f5f0e4;    
 
-  --text-dark:   #2d3e30;    /* dark text color */
-  --text-gray:   #6b7c6e;    /* gray/muted text */
+  --text-dark:   #2d3e30;    
+  --text-gray:   #6b7c6e;    
   --white:       #ffffff;
 
-  --border:      #cce5d4;    /* light green border */
+  --border:      #cce5d4;    
   --shadow:      rgba(90, 158, 111, 0.15);
 }
 
-
-/* -----------------------------------------------
-   2. RESET — removes browser default styles
------------------------------------------------ */
 * {
   margin: 0;
   padding: 0;
@@ -37,7 +22,7 @@
 }
 
 html {
-  scroll-behavior: smooth;   /* smooth scroll on nav click */
+  scroll-behavior: smooth;   
 }
 
 body {
@@ -57,28 +42,19 @@ img {
   max-width: 100%;
 }
 
-
-/* -----------------------------------------------
-   3. REUSABLE HELPERS
------------------------------------------------ */
-
-/* Centers content and limits width */
 .section-wrapper {
   max-width: 1050px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
-/* Section padding */
 .section {
   padding: 75px 0;
 }
 
-/* Alternating section backgrounds */
 .white-bg  { background-color: var(--white); }
 .cream-bg  { background-color: var(--cream-2); }
 
-/* Section heading + green underline */
 .section-header {
   text-align: center;
   margin-bottom: 45px;
@@ -99,7 +75,6 @@ img {
   margin: 0 auto;
 }
 
-/* Buttons */
 .btn {
   display: inline-block;
   padding: 11px 28px;
@@ -141,12 +116,8 @@ img {
   text-align: center;
 }
 
-
-/* -----------------------------------------------
-   4. NAVBAR
------------------------------------------------ */
 .navbar {
-  position: fixed;          /* sticks to top on scroll */
+  position: fixed;          
   top: 0;
   left: 0;
   right: 0;
@@ -172,7 +143,6 @@ img {
   color: var(--green);
 }
 
-/* Desktop nav links */
 .nav-links {
   list-style: none;
   display: flex;
@@ -190,7 +160,6 @@ img {
   color: var(--green);
 }
 
-/* Hamburger button — hidden on desktop */
 .hamburger {
   display: none;
   flex-direction: column;
@@ -209,16 +178,12 @@ img {
   transition: 0.3s;
 }
 
-
-/* -----------------------------------------------
-   5. HOME / HERO SECTION
------------------------------------------------ */
 .home-section {
   min-height: 100vh;
   background: linear-gradient(140deg, var(--cream) 55%, var(--green-light) 100%);
   display: flex;
   align-items: center;
-  padding-top: 62px;        /* leaves room for fixed navbar */
+  padding-top: 62px;        
 }
 
 .home-wrapper {
@@ -228,32 +193,29 @@ img {
   display: flex;
   align-items: center;
   gap: 60px;
-  flex-wrap: wrap;          /* stacks on small screens */
+  flex-wrap: wrap;          
 }
 
-/* --- Profile Photo --- */
 .photo-box {
   flex-shrink: 0;
 }
 
-/* The actual photo */
 .profile-photo {
   width: 240px;
   height: 240px;
-  border-radius: 50%;       /* makes it a circle */
-  object-fit: cover;        /* fills circle without distorting */
+  border-radius: 50%;       
+  object-fit: cover;        
   border: 5px solid var(--green);
   box-shadow: 0 8px 30px var(--shadow);
 }
 
-/* Placeholder box shown when no photo file is found */
 .photo-placeholder {
   width: 240px;
   height: 240px;
   border-radius: 50%;
   border: 3px dashed var(--green);
   background-color: var(--green-light);
-  display: none;            /* hidden by default; JS shows it if photo missing */
+  display: none;            
   flex-direction: column;
   align-items: center;
   justify-content: center;
@@ -278,13 +240,16 @@ img {
   line-height: 1.5;
 }
 
-/* --- Home Text --- */
 .home-text {
   flex: 1;
   min-width: 260px;
 }
 
-
+.hello-text {
+  font-size: 1rem;
+  color: var(--text-gray);
+  margin-bottom: 4px;
+}
 
 .my-name {
   font-size: 2.8rem;
@@ -314,10 +279,6 @@ img {
   flex-wrap: wrap;
 }
 
-
-/* -----------------------------------------------
-   6. EDUCATION SECTION
------------------------------------------------ */
 .education-card {
   display: flex;
   gap: 22px;
@@ -327,7 +288,7 @@ img {
   border-radius: 16px;
   padding: 30px;
   max-width: 700px;
-  margin: 0 auto;
+  margin: 0 auto 20px; 
 }
 
 .edu-icon {
@@ -365,10 +326,6 @@ img {
   margin-top: 8px;
 }
 
-
-/* -----------------------------------------------
-   7. SKILLS SECTION
------------------------------------------------ */
 .skills-grid {
   display: flex;
   flex-wrap: wrap;
@@ -411,10 +368,6 @@ img {
   color: var(--text-gray);
 }
 
-
-/* -----------------------------------------------
-   8. PROJECTS SECTION
------------------------------------------------ */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -489,19 +442,18 @@ img {
   border-radius: 20px;
 }
 
-
-/* -----------------------------------------------
-   9. CONTACT SECTION
------------------------------------------------ */
-
+.contact-only {
+  max-width: 550px;
+  margin: 0 auto;
+}
 
 .contact-intro {
   font-size: 0.95rem;
   color: var(--text-gray);
   margin-bottom: 24px;
+  text-align: center;
 }
 
-/* Each contact info row */
 .contact-row {
   display: flex;
   align-items: center;
@@ -540,12 +492,6 @@ a.contact-row:hover {
   color: var(--text-dark);
 }
 
-
-
-
-/* -----------------------------------------------
-   10. FOOTER
------------------------------------------------ */
 .footer {
   background-color: var(--green);
   color: var(--white);
@@ -554,13 +500,9 @@ a.contact-row:hover {
   font-size: 0.84rem;
 }
 
-
-/* -----------------------------------------------
-   11. RESPONSIVE — TABLET (768px and below)
------------------------------------------------ */
 @media (max-width: 768px) {
 
-  /* Show hamburger, hide desktop nav */
+  
   .hamburger {
     display: flex;
   }
@@ -579,7 +521,7 @@ a.contact-row:hover {
     box-shadow: 0 6px 16px var(--shadow);
   }
 
-  /* JS adds this class to show the menu */
+  
   .nav-links.open {
     display: flex;
   }
@@ -594,7 +536,7 @@ a.contact-row:hover {
     background-color: var(--green-light);
   }
 
-  /* Hero stacks vertically */
+  
   .home-wrapper {
     flex-direction: column;
     text-align: center;
@@ -614,27 +556,21 @@ a.contact-row:hover {
     justify-content: center;
   }
 
-  /* Education card stacks */
+  
   .education-card {
     flex-direction: column;
     align-items: center;
     text-align: center;
   }
-
-
 }
 
-
-/* -----------------------------------------------
-   12. RESPONSIVE — MOBILE (480px and below)
------------------------------------------------ */
 @media (max-width: 480px) {
 
   .my-name {
     font-size: 1.85rem;
   }
 
-  /* Smaller photo on small phones */
+  
   .profile-photo,
   .photo-placeholder {
     width: 190px;
