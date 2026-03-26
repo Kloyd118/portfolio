@@ -1,0 +1,657 @@
+/* ================================================
+   KLOYD MOLINA — PORTFOLIO
+   Color Palette: Green + Cream
+   Font: Poppins
+   ================================================ */
+
+
+/* -----------------------------------------------
+   1. COLOR & FONT VARIABLES
+   (Change these to update the whole site's look!)
+----------------------------------------------- */
+:root {
+  --green:       #5a9e6f;    /* main green (medium, not dark) */
+  --green-hover: #4a8c5c;    /* slightly darker green for hover */
+  --green-light: #eaf4ee;    /* very light green for backgrounds */
+  --green-badge: #d4ebdb;    /* light green for tags/badges */
+
+  --cream:       #fffdf6;    /* main cream background */
+  --cream-2:     #f5f0e4;    /* slightly darker cream */
+
+  --text-dark:   #2d3e30;    /* dark text color */
+  --text-gray:   #6b7c6e;    /* gray/muted text */
+  --white:       #ffffff;
+
+  --border:      #cce5d4;    /* light green border */
+  --shadow:      rgba(90, 158, 111, 0.15);
+}
+
+
+/* -----------------------------------------------
+   2. RESET — removes browser default styles
+----------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;   /* smooth scroll on nav click */
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--cream);
+  color: var(--text-dark);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+
+/* -----------------------------------------------
+   3. REUSABLE HELPERS
+----------------------------------------------- */
+
+/* Centers content and limits width */
+.section-wrapper {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Section padding */
+.section {
+  padding: 75px 0;
+}
+
+/* Alternating section backgrounds */
+.white-bg  { background-color: var(--white); }
+.cream-bg  { background-color: var(--cream-2); }
+
+/* Section heading + green underline */
+.section-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-header h2 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.header-line {
+  width: 55px;
+  height: 4px;
+  background-color: var(--green);
+  border-radius: 4px;
+  margin: 0 auto;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 11px 28px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid var(--green);
+}
+
+.btn-filled {
+  background-color: var(--green);
+  color: var(--white);
+}
+
+.btn-filled:hover {
+  background-color: var(--green-hover);
+  border-color: var(--green-hover);
+  transform: translateY(-2px);
+}
+
+.btn-border {
+  background-color: transparent;
+  color: var(--green);
+}
+
+.btn-border:hover {
+  background-color: var(--green);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.full-width {
+  width: 100%;
+  border-radius: 10px;
+  padding: 13px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+
+/* -----------------------------------------------
+   4. NAVBAR
+----------------------------------------------- */
+.navbar {
+  position: fixed;          /* sticks to top on scroll */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background-color: var(--white);
+  border-bottom: 2px solid var(--border);
+  box-shadow: 0 2px 12px var(--shadow);
+}
+
+.nav-wrapper {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-brand {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--green);
+}
+
+/* Desktop nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-gray);
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--green);
+}
+
+/* Hamburger button — hidden on desktop */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2.5px;
+  background-color: var(--text-dark);
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+
+/* -----------------------------------------------
+   5. HOME / HERO SECTION
+----------------------------------------------- */
+.home-section {
+  min-height: 100vh;
+  background: linear-gradient(140deg, var(--cream) 55%, var(--green-light) 100%);
+  display: flex;
+  align-items: center;
+  padding-top: 62px;        /* leaves room for fixed navbar */
+}
+
+.home-wrapper {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;          /* stacks on small screens */
+}
+
+/* --- Profile Photo --- */
+.photo-box {
+  flex-shrink: 0;
+}
+
+/* The actual photo */
+.profile-photo {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;       /* makes it a circle */
+  object-fit: cover;        /* fills circle without distorting */
+  border: 5px solid var(--green);
+  box-shadow: 0 8px 30px var(--shadow);
+}
+
+/* Placeholder box shown when no photo file is found */
+.photo-placeholder {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  border: 3px dashed var(--green);
+  background-color: var(--green-light);
+  display: none;            /* hidden by default; JS shows it if photo missing */
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  gap: 8px;
+  color: var(--green-hover);
+}
+
+.camera-icon {
+  font-size: 2.5rem;
+}
+
+.photo-placeholder p {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.photo-placeholder small {
+  font-size: 0.72rem;
+  color: var(--text-gray);
+  line-height: 1.5;
+}
+
+/* --- Home Text --- */
+.home-text {
+  flex: 1;
+  min-width: 260px;
+}
+
+
+
+.my-name {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.my-role {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--green);
+  margin-bottom: 14px;
+}
+
+.my-tagline {
+  font-size: 0.95rem;
+  color: var(--text-gray);
+  max-width: 430px;
+  margin-bottom: 28px;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+
+/* -----------------------------------------------
+   6. EDUCATION SECTION
+----------------------------------------------- */
+.education-card {
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+  background-color: var(--green-light);
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.edu-icon {
+  font-size: 2.4rem;
+  flex-shrink: 0;
+}
+
+.edu-details h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 5px;
+}
+
+.school-name {
+  font-size: 0.95rem;
+  color: var(--green-hover);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.edu-year {
+  font-size: 0.82rem;
+  color: var(--text-gray);
+  margin-bottom: 10px;
+  background-color: var(--green-badge);
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 20px;
+}
+
+.edu-desc {
+  font-size: 0.88rem;
+  color: var(--text-gray);
+  margin-top: 8px;
+}
+
+
+/* -----------------------------------------------
+   7. SKILLS SECTION
+----------------------------------------------- */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skill-card {
+  background-color: var(--white);
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  padding: 28px 20px;
+  width: 160px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+  border-color: var(--green);
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px var(--shadow);
+}
+
+.skill-card img {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 12px;
+  object-fit: contain;
+}
+
+.skill-card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.skill-card p {
+  font-size: 0.75rem;
+  color: var(--text-gray);
+}
+
+
+/* -----------------------------------------------
+   8. PROJECTS SECTION
+----------------------------------------------- */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  background-color: var(--cream);
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  border-color: var(--green);
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px var(--shadow);
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.proj-num {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--green);
+  opacity: 0.25;
+  line-height: 1;
+}
+
+.proj-tag {
+  font-size: 0.72rem;
+  font-weight: 600;
+  background-color: var(--green-badge);
+  color: var(--green-hover);
+  border: 1px solid var(--border);
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.project-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 0.87rem;
+  color: var(--text-gray);
+  margin-bottom: 18px;
+  line-height: 1.7;
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tech-list span {
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: var(--green);
+  color: var(--white);
+  padding: 4px 13px;
+  border-radius: 20px;
+}
+
+
+/* -----------------------------------------------
+   9. CONTACT SECTION
+----------------------------------------------- */
+
+
+.contact-intro {
+  font-size: 0.95rem;
+  color: var(--text-gray);
+  margin-bottom: 24px;
+}
+
+/* Each contact info row */
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background-color: var(--white);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 13px 16px;
+  margin-bottom: 12px;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+a.contact-row:hover {
+  border-color: var(--green);
+  transform: translateX(4px);
+  box-shadow: 0 4px 14px var(--shadow);
+}
+
+.contact-emoji {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.c-label {
+  font-size: 0.68rem;
+  color: var(--text-gray);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 1px;
+}
+
+.c-value {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+
+
+
+/* -----------------------------------------------
+   10. FOOTER
+----------------------------------------------- */
+.footer {
+  background-color: var(--green);
+  color: var(--white);
+  text-align: center;
+  padding: 18px 20px;
+  font-size: 0.84rem;
+}
+
+
+/* -----------------------------------------------
+   11. RESPONSIVE — TABLET (768px and below)
+----------------------------------------------- */
+@media (max-width: 768px) {
+
+  /* Show hamburger, hide desktop nav */
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 62px;
+    left: 0;
+    right: 0;
+    background-color: var(--white);
+    flex-direction: column;
+    gap: 0;
+    padding: 10px 0;
+    border-bottom: 2px solid var(--border);
+    box-shadow: 0 6px 16px var(--shadow);
+  }
+
+  /* JS adds this class to show the menu */
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li a {
+    display: block;
+    padding: 12px 24px;
+    font-size: 0.95rem;
+  }
+
+  .nav-links li a:hover {
+    background-color: var(--green-light);
+  }
+
+  /* Hero stacks vertically */
+  .home-wrapper {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    padding: 50px 20px 60px;
+  }
+
+  .my-name {
+    font-size: 2.2rem;
+  }
+
+  .my-tagline {
+    margin: 0 auto 24px;
+  }
+
+  .home-buttons {
+    justify-content: center;
+  }
+
+  /* Education card stacks */
+  .education-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+
+}
+
+
+/* -----------------------------------------------
+   12. RESPONSIVE — MOBILE (480px and below)
+----------------------------------------------- */
+@media (max-width: 480px) {
+
+  .my-name {
+    font-size: 1.85rem;
+  }
+
+  /* Smaller photo on small phones */
+  .profile-photo,
+  .photo-placeholder {
+    width: 190px;
+    height: 190px;
+  }
+
+  .skill-card {
+    width: 130px;
+    padding: 20px 14px;
+  }
+
+  .skill-card img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .section {
+    padding: 55px 0;
+  }
+}
